@@ -1,0 +1,32 @@
+﻿{
+	"version": 1765785329,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/tiledbackground.png",
+		"images/tanah1-sheet0.png",
+		"images/bg_utama-sheet0.png",
+		"images/sprite17-sheet0.png",
+		"images/karakter_utama-sheet0.png",
+		"images/sprite-sheet0.png",
+		"images/koin-sheet0.png",
+		"images/sprite2-sheet0.png",
+		"images/sprite2-sheet1.png",
+		"images/bom-sheet0.png",
+		"images/sprite4-sheet0.png",
+		"images/sprite5-sheet0.png",
+		"images/sprite6-sheet0.png",
+		"images/sprite7-sheet0.png",
+		"images/lb-sheet0.png",
+		"media/edm-gaming-music-335408.m4a",
+		"media/edm-gaming-music-335408.ogg",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
